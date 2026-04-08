@@ -1,0 +1,7 @@
+*.o
+build/
+buildroot/output/
+*.img
+.vscode/
+*.log
+*.swp
